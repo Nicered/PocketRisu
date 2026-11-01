@@ -60,3 +60,22 @@ Cargo.lock
 test/fixtures/
 
 user_plugin/
+
+# local NovelAI prompt tuning output
+/nai-tuning/
+
+# local runtime data, images and reference material
+/data/
+/etc/
+/.claude/
+/asset-view-cache/
+exif-export/
+asset-gallery/
+*.har
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.gif
+/*.avif
+/*.zip
